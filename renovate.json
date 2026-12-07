@@ -88,6 +88,16 @@
       "automerge": true
     },
     {
+      "description": "Automerge ca-certificates updates of any type: its date-based versions make every release look like a major, and Ubuntu drops the old version from the archive, which breaks every build until the pin is bumped",
+      "matchDatasources": [
+        "deb"
+      ],
+      "matchDepNames": [
+        "ca-certificates"
+      ],
+      "automerge": true
+    },
+    {
       "description": "Group non-major GitHub Actions updates into a single PR",
       "matchManagers": [
         "github-actions"
