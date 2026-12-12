@@ -29,9 +29,9 @@ ARG FILE_amd64_VERSION="1:5.46-5build2"
 ARG FILE_arm64_VERSION="1:5.46-5build2"
 
 # renovate-apt-docker: arch=amd64 versioning=loose depName=libatomic1
-ARG LIBATOMIC_amd64_VERSION="16-20260322-1ubuntu1"
+ARG LIBATOMIC_amd64_VERSION="16-20260322-1ubuntu1.1"
 # renovate-apt-docker: arch=arm64 versioning=loose depName=libatomic1
-ARG LIBATOMIC_arm64_VERSION="16-20260322-1ubuntu1"
+ARG LIBATOMIC_arm64_VERSION="16-20260322-1ubuntu1.1"
 
 # install dependencies
 RUN GOLANG_VERSION=$(eval "echo \$GOLANG_${TARGETARCH}_VERSION") \
